@@ -51,8 +51,8 @@ session_ids: [B1, B2, H1, H2, Sc1, Sc2, P1, P2]
 # remove noise from scan head
 preprocess:
   remove_ripple: true               # master switch for FFT-based ripple noise removal (first channel only)
-  ripple_amplitude_threshold: 9.5 #8.5   # log-amplitude threshold for spike detection
-  ripple_win: 46                    # half-size of DC mask window (pixels)
+  ripple_amplitude_threshold: 9.2 #8.5   # log-amplitude threshold for spike detection
+  ripple_win: 45                    # half-size of DC mask window (pixels)
 
 # --- Suite2p parameters (suite2p 1.1.0 nested structure) ----
 # Every tunable parameter is listed with its default; change any value as needed.
@@ -97,7 +97,7 @@ suite2p:
       save_ops_orig: true        # save db/settings/reg_outputs/detection_outputs into ops
 
     registration:
-      nimg_init: 800 #400             # subsampled frames used to build the reference image
+      nimg_init: 1200            # subsampled frames used to build the reference image
       batch_size: 200            # frames per registration batch (lower if GPU runs out of memory)
       maxregshift: 0.1           # max rigid shift as fraction of frame max(width,height)
       align_by_chan2: false      # align using the non-functional channel
