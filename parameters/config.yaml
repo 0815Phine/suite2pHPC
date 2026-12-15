@@ -92,7 +92,7 @@ suite2p:
       delete_bin: false          # delete data.bin after processing
       move_bin: false            # move binary from fast_disk to save_path when done
       combined: true             # combine planes into a single result
-      save_mat: false            # also save Fall.mat (MATLAB)
+      save_mat: true             # also save Fall.mat (MATLAB)
       save_NWB: false            # also save NWB file
       save_ops_orig: true        # save db/settings/reg_outputs/detection_outputs into ops
 
