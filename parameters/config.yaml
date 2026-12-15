@@ -45,7 +45,7 @@ key_path:
 # animalID_date_time_sessionnum_sessionID). Used by dataexchange.py to
 # tell real session files apart from test files / FOV images in the raw
 # data folder (upload options 0 and 1).
-session_ids: [B1, B2, H1, H2, Sc1, Sc2, P1, P2]
+session_ids: [B1, B2, H1, H2, Sc1, Sc2, Sc3, Sc4, P1, P2, P3, P4, P5, P6]
 
 # --- Preprocessing ---
 # remove noise from scan head
